@@ -1,2 +1,1 @@
-O projeto chamado Chalupa visa facilitar o dia a dia de pessoas que necessitam realizar pequenas mudanças como poucos móveis, eletrodomésticos, pequenas cargas, etc. Para isso, será desenvolvido um aplicativo que visa conectar as pessoas que trabalham com este tipo de transporte e os clientes.
 ### [Tipos de Serviços](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Tipos-de-servi%C3%A7os)
