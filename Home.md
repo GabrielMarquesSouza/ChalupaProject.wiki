@@ -1,1 +1,0 @@
-# [Curriculos](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Curr%C3%ADculos)
