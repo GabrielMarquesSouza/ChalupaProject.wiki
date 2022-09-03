@@ -1,1 +1,1 @@
-![Chalupa2](https://user-images.githubusercontent.com/88862015/186999581-246e9225-a97b-48c7-9624-e7f834c851ca.png)
+![ChalupaProject](https://user-images.githubusercontent.com/88862015/188253583-64a87013-c316-4686-9d3a-94b0420ea86c.jpg)
