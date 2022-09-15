@@ -20,3 +20,5 @@ Técnico em computação gráfica
 Analista de Dados na BRASSCOM
 <br/>
 Tenho bastante interesse na área de dados e estou me aprofundando no conhecimento de Python(biblioteca Pandas e Matplotlib), Power Bi e Banco de dados. Estou estudando para ser um futuro cientista de dados.
+<br/>
+https://www.linkedin.com/in/vinicius-brancatti/
