@@ -18,3 +18,5 @@ TIA: 32180691
 Técnico em computação gráfica
 <br/>
 Analista de Dados na BRASSCOM
+<br/>
+Tenho bastante interesse na área de dados e estou me aprofundando no conhecimento de Python(biblioteca Pandas e Matplotlib), Power Bi e Banco de dados. Estou estudando para ser um futuro cientista de dados.
