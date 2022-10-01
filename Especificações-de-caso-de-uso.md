@@ -1,5 +1,5 @@
 Aluno: Gabriel Lira Aita - TIA: 42119723 
-[Especificação_Adicionar_Veiculo.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9592898/Especificacao_Adicionar_Veiculo.pdf)
+[Cadastrar_novo_veiculo.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9690783/Cadastrar_novo_veiculo.pdf)
 <br>
 Aluno: Victor de Oliveira Semedo - TIA: 42103533
 [Especificação_SolicitarTransporte_VictorSemedo.docx.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9592745/Especificacao_SolicitarTransporte_VictorSemedo.docx.pdf)
