@@ -8,7 +8,7 @@ Aluno: Gabriel Marques de Souza - TIA:42123291
 [Especificação_Cancelamento.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9592912/Especificacao_Cancelamento.pdf)
 <br>
 Aluno: Vinicius Brancatti dos Santos Vitor - TIA: 32180691
-[caso de uso Vinicius Brancatti 32180691 - Avaliação .pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9690883/caso.de.uso.Vinicius.Brancatti.32180691.-.Avaliacao.pdf)
+[caso de uso Vinicius Brancatti 32180691 - Avaliação .pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9690890/caso.de.uso.Vinicius.Brancatti.32180691.-.Avaliacao.pdf)
 
 
 
