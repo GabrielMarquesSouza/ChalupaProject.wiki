@@ -1,2 +1,2 @@
 
-![ClassDiagramChalupa](https://user-images.githubusercontent.com/100798999/193422479-7cb8ea44-084f-4831-8669-30da8e353877.jpg)
+![ClassDiagramChalupa](https://user-images.githubusercontent.com/100798999/198851268-063240ba-0236-4a78-b3dc-f3e28433a27a.jpg)
