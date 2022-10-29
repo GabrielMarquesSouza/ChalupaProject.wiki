@@ -1,1 +1,1 @@
-![CasoUso](https://user-images.githubusercontent.com/100798999/193422491-5a8315a4-7af5-445e-bb01-2b9d4bcc17cb.jpg)
+![CasoUso](https://user-images.githubusercontent.com/100798999/198851235-7cfc5098-a91b-4570-b48b-e3aeba0f70b4.jpg)
