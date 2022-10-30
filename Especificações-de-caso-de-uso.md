@@ -8,8 +8,9 @@ Aluno: Victor de Oliveira Semedo - TIA: 42103533
 Aluno: Gabriel Marques de Souza - TIA:42123291
 [Especificação_Cancelamento.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9894728/Especificacao_Cancelamento.pdf)
 <br>
-Aluno: Vinicius Brancatti dos Santos Vitor - TIA: 32180691
-[Especificacao_Avaliacao_entrega_.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896658/Especificacao_Avaliacao_entrega_.pdf)
+Aluno: Vinicius Brancatti dos Santos Vitor - TIA: 32180691 
+[Especificacao_Avaliacao_entrega_.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896660/Especificacao_Avaliacao_entrega_.pdf)
+
 
 
 
