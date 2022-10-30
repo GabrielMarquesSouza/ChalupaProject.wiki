@@ -1,5 +1,3 @@
-
-
 Aluno: Gabriel Lira Aita - TIA: 42119723 
 [Cadastrar_novo_veiculo.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9690783/Cadastrar_novo_veiculo.pdf)
 <br>
