@@ -10,7 +10,8 @@ Aluno: Gabriel Marques de Souza - TIA:42123291
 <br>
 Aluno: Vinicius Brancatti dos Santos Vitor - TIA: 32180691
 <br>
-[Especificacao_Avaliacao_entrega_.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896650/Especificacao_Avaliacao_entrega_.pdf)
+[Especificacao_Avaliacao_entrega_.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896652/Especificacao_Avaliacao_entrega_.pdf)
+
 
 
 
