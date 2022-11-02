@@ -1,7 +1,7 @@
 ### [Bem Vindo a Chalupa](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/CHALUPA)
 ### [Curiculos](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Curr%C3%ADculos)
 ### [Diagrama de Caso de Uso](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Caso-de-Uso)
-### [Diagrama de Classe de Dominio](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Classe)
+### [Diagrama de Classe de Dominio](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
 ### [Especificações de Caso de Uso](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso)
 ### [Modelo de Processo de Negocio](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Modelo-de-Processo-de-Neg%C3%B3cio)
 ### [Protótipo](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Prot%C3%B3tipo)
