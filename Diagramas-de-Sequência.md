@@ -2,7 +2,7 @@ Victor de Oliveira Semedo - TIA: 42103533
 [SD_SolicitarTransporte.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896579/SD_SolicitarTransporte.pdf)
 <br>
 Gabriel Lira Aita - TIA: 42119723
-[SD_CadastrarNovoVeiculo.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896698/SD_CadastrarNovoVeiculo.pdf)
+[SD_RevisarPedido.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9924416/SD_RevisarPedido.pdf)
 <br>
 Gabriel Marques de Souza - TIA:42123291
 [SD_Cancelamento.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896727/SD_Cancelamento.pdf)
