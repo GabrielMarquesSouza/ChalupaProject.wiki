@@ -1,6 +1,6 @@
 
 Aluno: Gabriel Lira Aita - TIA: 42119723 
-[Cadastrar_novo_veiculo.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896667/Cadastrar_novo_veiculo.pdf)
+[Revisar_pedido.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9924412/Revisar_pedido.pdf)
 <br>
 Aluno: Gabriel Marques de Souza - TIA:42123291
 [Especificação_Cancelamento.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9894728/Especificacao_Cancelamento.pdf)
