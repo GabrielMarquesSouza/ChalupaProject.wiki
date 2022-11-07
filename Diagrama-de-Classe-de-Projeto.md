@@ -6,3 +6,6 @@ Vinicius Brancatti - TIA: 32180691
 <br>
 Victor de Oliveira Semedo - TIA: 42103533
 [DiagramaClasseProjeto_ST.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9953838/DiagramaClasseProjeto_ST.pdf)
+<br>
+Gabriel Marques de Souza - TIA: 42123291
+[Diagrama de Classe de Projeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9954116/Diagrama.de.Classe.de.Projeto.pdf)
