@@ -6,3 +6,4 @@
 ### [Modelo de Processo de Negocio](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Modelo-de-Processo-de-Neg%C3%B3cio)
 ### [Prototipo](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Prot%C3%B3tipo)
 ### [Diagrama de Sequencia](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagramas-de-Sequ%C3%AAncia)
+### [Diagrama de Classe de Projeto](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Classe-de-Projeto)
