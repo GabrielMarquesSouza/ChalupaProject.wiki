@@ -1,4 +1,3 @@
-### [Bem Vindo a Chalupa](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/CHALUPA)
 ### [Curiculos](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Curr%C3%ADculos)
 ### [Diagrama de Caso de Uso](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Caso-de-Uso)
 ### [Diagrama de Classe de Dominio](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
