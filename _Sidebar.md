@@ -6,3 +6,4 @@
 ### [Protótipo](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Prot%C3%B3tipo)
 ### [Diagrama De Sequencia](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagramas-de-Sequ%C3%AAncia)
 ### [Diagrama de Classe de Projeto](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Classe-de-Projeto)
+### [Diagrama de Camadas](https://github.com/GabrielMarquesSouza/ChalupaProject/wiki/Diagrama-de-Camadas)
