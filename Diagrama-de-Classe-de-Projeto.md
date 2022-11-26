@@ -2,7 +2,7 @@ Gabriel Lira Aita - TIA: 42119723
 [DiagramaClasseProjeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9924422/DiagramaClasseProjeto.pdf)
 <br>
 Vinicius Brancatti - TIA: 32180691
-[SD_diagrama_avaliação.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10096982/SD_diagrama_avaliacao.pdf)
+[DiagramaClasseProjeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10097008/DiagramaClasseProjeto.pdf)
 <br>
 Victor de Oliveira Semedo - TIA: 42103533
 [DiagramaClasseProjeto_ST.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9953838/DiagramaClasseProjeto_ST.pdf)
