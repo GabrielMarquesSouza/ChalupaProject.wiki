@@ -8,5 +8,5 @@ Gabriel Marques de Souza - TIA:42123291
 [SD_Cancelamento.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9896727/SD_Cancelamento.pdf)
 <br>
 Vinicius Brancatti dos Santos Vitor - TIA: 32180691
-[SD_Avaliação.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10095190/SD_Avaliacao.pdf)
+[SD_diagrama_avaliação.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10096965/SD_diagrama_avaliacao.pdf)
 
