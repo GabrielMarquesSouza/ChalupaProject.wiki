@@ -1,5 +1,5 @@
 Gabriel Lira Aita - TIA: 42119723
-[DiagramaClasseProjeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/9924422/DiagramaClasseProjeto.pdf)
+[DiagramaClasseProjeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10097074/DiagramaClasseProjeto.pdf)
 <br>
 Vinicius Brancatti - TIA: 32180691
 [DiagramaClasseProjeto.pdf](https://github.com/GabrielMarquesSouza/ChalupaProject/files/10097008/DiagramaClasseProjeto.pdf)
